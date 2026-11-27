@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://REMPLACER-LIEN-DU-SITE/sitemap.xml
